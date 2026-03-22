@@ -1,0 +1,2 @@
+class NumericalSolver:
+    pass
